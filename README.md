@@ -2,7 +2,7 @@
 
 **The SimonDuino Colour Match Game** is a PCB take on the classic Simon colour-matching electronic game, built around an ATmega328P. It's loosely based on the Arduino Nano layout, so it works straight from the Arduino IDE, and since every usual Arduino pin is broken out to headers, it doubles as a fully working ATmega328P Arduino board.
 
-This project was done as part of the *Crash Course Electronics* class in **Andre LaMothe's Arduino and Microcontroller Development course on Udemy**.
+This project was done as part of the *Crash Course Electronics* class in **Andre LaMothe's Arduino and Microcontroller Development course on Udemy. View full project here:** https://workspace.circuitmaker.com/Projects/Details/YusufAtolagbe/yusufsimonduino.
 
 ---
 
